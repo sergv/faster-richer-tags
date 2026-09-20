@@ -127,7 +127,7 @@ searchInfo =
 
 commandParser :: Parser Command
 commandParser =
-  hsubparser $
+  subparser $
     command "generate" (Generate    <$> generateInfo)  <>
     command "search"   (Search      <$> searchInfo)
 
