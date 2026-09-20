@@ -134,7 +134,7 @@ commandParser =
 progInfo :: ParserInfo Command
 progInfo = info
   (helper <*> commandParser)
-  (fullDesc <> header "Like ‘fast-tags’ but produces extra info about where names can be imported from (both which modules and which packages) by tracking name reexports.")
+  (fullDesc <> header "Tag generator similar to ‘fast-tags’ that produces extra info about where names can be imported from (both which modules and which packages) by tracking name reexports.")
 
 -- shouldCollectHaskellFile :: AbsDir -> AbsFile -> Basename OsPath -> IO (Maybe OsPath)
 -- shouldCollectHaskellFile absDir absFile (Basename basePath) = undefined
