@@ -123,7 +123,7 @@ searchInfo :: ParserInfo SearchConfig
 searchInfo =
   info
     (helper <*> searchParser)
-    (fullDesc <> headerWithDesc "Generate tags in compact sexp-based format from files specified on stdin")
+    (fullDesc <> headerWithDesc "Search for a visible name in file to find out where it comes from")
 
 commandParser :: Parser Command
 commandParser =
