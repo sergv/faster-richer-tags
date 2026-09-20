@@ -19,7 +19,7 @@ build-type:
 
 flag dev
   description:
-    Enable development aids
+    Enable development aids such as callstacks and/or assertions
   default:
     False
   manual:
